@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Serah798
 - 👀 I’m interested in software development
-- 🌱 I’m currently learning python and javascript
+- 🌱 I’m currently learning Fullstack web development
 - 💞️ I’m looking to collaborate on software development.
 - 📫 How to reach me - my email serahwaithera798@gmail.com
 - 😄 Pronouns: her/she
