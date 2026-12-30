@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Serah
+- 👋 Hi, I’m Serah
 - 👀 I’m interested in software development
 - 🌱 I’m currently learning Fullstack web development
 - 💞️ I’m looking to collaborate on software development projects.
